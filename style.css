@@ -765,12 +765,12 @@ button {
   pointer-events: none;
 }
 
-.photo-one { top: 105px; left: 46px !important; }
-.photo-two { top: 107px; right: 45px !important; animation-delay: .5s; }
-.photo-three { top: 230px; left: 24px; animation-delay: 1s; }
-.photo-four { top: 230px; right: 24px; animation-delay: 1.5s; }
-.photo-five { top: 350px; left: -5px !important; animation-delay: 2s; }
-.photo-six { top: 360px; right: -5px !important; animation-delay: 2.5s; }
+.photo-one { top: 25px; left: 126px !important; }
+.photo-two { top: 157px; right: 35px !important; animation-delay: .5s; }
+.photo-three { top: 160px; left: 34px !important; animation-delay: 1s; }
+.photo-four { top: 300px; right: -5px !important; animation-delay: 1.5s; }
+.photo-five { top: 300px; left: -5px !important; animation-delay: 2s; }
+.photo-six { top: 310px ; right: -50px ; animation-delay: 2.5s; }
 
 @keyframes ornamentFloat {
   0%, 100% { translate: 0 0; }
